@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api.json",
-      "destination": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
+      "destination": "/api/proxy"
     }
   ]
 }
